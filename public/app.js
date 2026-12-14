@@ -1,20 +1,20 @@
 const PHONE = '2348072470751';   // orders go to this WhatsApp number
-const SIZES = [['30ml', .65], ['50ml', 1], ['100ml', 1.7]];
 const $ = s => document.querySelector(s);
 const P = Object.fromEntries(window.PRODUCTS.map(p => [p.id, p]));
 const money = n => '₦' + n.toLocaleString('en-NG');
-const priceOf = (p, size) => p.set ? p.price : Math.round(p.price * SIZES.find(s => s[0] === size)[1] / 500) * 500;
-const defSize = p => p.set ? p.set : '50ml';
+const pic = p => p.photo || 'img/' + p.id + '.svg';
+const full = p => p.brand + ' ' + p.name;
 
 /* ---------- product cards ---------- */
 const card = p => `<article class="card">
-  <button type="button" class="pic" data-view="${p.id}" aria-label="See ${p.name}">
-    <img src="img/${p.id}.svg" alt="${p.name} bottle" width="600" height="720" loading="lazy">
+  <button type="button" class="pic" data-view="${p.id}" aria-label="See ${full(p)}">
+    <img src="${pic(p)}" alt="${full(p)}${p.photo ? '' : ' (drawing)'}" width="600" height="720" loading="lazy">
     ${p.tag ? `<span class="tag">${p.tag}</span>` : ''}
   </button>
   <div>
+    <p class="brand">${p.brand}</p>
     <h3>${p.name}</h3>
-    <p class="fam">${p.set || p.family}</p>
+    <p class="fam">${p.set ? p.size : p.family + ' · ' + p.size}</p>
     ${p.set ? `<p class="line">${p.line}</p>` : ''}
     <div class="row"><b>${money(p.price)}</b><button type="button" class="add" data-add="${p.id}">Add to bag</button></div>
   </div>
@@ -38,42 +38,41 @@ $('#chips').onclick = e => {
 };
 
 /* ---------- product window ---------- */
-let open = null, size = '50ml';
+let open = null;
 function view(id) {
-  open = P[id]; size = defSize(open);
-  const p = open;
+  const p = open = P[id];
   $('#product').innerHTML = `<button type="button" class="x" data-close aria-label="Close">×</button><div class="detail">
-    <img src="img/${p.id}.svg" alt="${p.name} bottle" width="600" height="720">
+    <img src="${pic(p)}" alt="${full(p)}${p.photo ? '' : ' (drawing)'}" width="600" height="720">
     <div class="info">
-      <p class="eyebrow">${p.family}</p>
+      <p class="eyebrow">${p.brand} · ${p.size}</p>
       <h3 id="pname">${p.name}</h3>
       <p>${p.line}</p>
-      ${p.set ? `<ul class="notes"><li>${p.inside}</li></ul>` : `<ul class="notes"><li><span>Top</span>${p.top}</li><li><span>Heart</span>${p.heart}</li><li><span>Base</span>${p.base}</li></ul>
-      <div class="sizes" role="group" aria-label="Bottle size">${SIZES.map(([s]) => `<button type="button" data-size="${s}" aria-pressed="${s === size}">${s}<small>${money(priceOf(p, s))}</small></button>`).join('')}</div>`}
-      <button type="button" class="btn gold" id="padd">Add to bag · ${money(priceOf(p, size))}</button>
+      <ul class="notes">${p.set ? `<li>${p.inside}</li>` : p.notes ? `<li><span>Notes</span>${p.notes}</li>` : `<li><span>Top</span>${p.top}</li><li><span>Heart</span>${p.heart}</li><li><span>Base</span>${p.base}</li>`}</ul>
+      ${p.photo ? '' : '<p class="drawn">The picture is a drawing. Ask on WhatsApp for a photo of the bottle.</p>'}
+      <button type="button" class="btn gold" id="padd">Add to bag · ${money(p.price)}</button>
     </div></div>`;
   $('#product').showModal();
 }
 
 /* ---------- bag ---------- */
 let bag = [];
-try { bag = JSON.parse(localStorage.getItem('kafmax_bag') || '[]').filter(l => P[l.id] && l.qty > 0 && (P[l.id].set === l.size || SIZES.some(s => s[0] === l.size))); } catch (e) { bag = []; }
-const total = () => bag.reduce((t, l) => t + priceOf(P[l.id], l.size) * l.qty, 0);
+try { bag = JSON.parse(localStorage.getItem('kafmax_bag') || '[]').filter(l => P[l.id] && l.qty > 0); } catch (e) { bag = []; }
+const total = () => bag.reduce((t, l) => t + P[l.id].price * l.qty, 0);
 function save() {
   try { localStorage.setItem('kafmax_bag', JSON.stringify(bag)); } catch (e) { /* private mode: the bag still works until the page closes */ }
   $('#count').textContent = bag.reduce((n, l) => n + l.qty, 0);
   $('#total').textContent = money(total());
   $('#order').hidden = !bag.length;
   $('#lines').innerHTML = bag.length ? bag.map((l, i) => `<li>
-    <img src="img/${l.id}.svg" alt="" width="56" height="67">
-    <div>${P[l.id].name}<small>${l.size} · ${money(priceOf(P[l.id], l.size))}</small></div>
+    <img src="${pic(P[l.id])}" alt="" width="56" height="67">
+    <div>${P[l.id].name}<small>${P[l.id].size} · ${money(P[l.id].price)}</small></div>
     <div class="qty"><button type="button" data-q="-1" data-i="${i}" aria-label="One less ${P[l.id].name}">−</button>${l.qty}<button type="button" data-q="1" data-i="${i}" aria-label="One more ${P[l.id].name}">+</button></div>
   </li>`).join('') : '<li class="empty">Your bag is empty.</li>';
 }
 let timer;
-function add(id, sz) {
-  const line = bag.find(l => l.id === id && l.size === sz);
-  line ? line.qty++ : bag.push({ id, size: sz, qty: 1 });
+function add(id) {
+  const line = bag.find(l => l.id === id);
+  line ? line.qty++ : bag.push({ id, qty: 1 });
   save();
   const b = $('#bagbtn'); b.classList.remove('bump'); void b.offsetWidth; b.classList.add('bump');
   $('#toast').textContent = P[id].name + ' added to your bag';
@@ -86,13 +85,9 @@ document.addEventListener('click', e => {
   if (e.target.matches('dialog')) return e.target.close();          // click outside closes
   const b = e.target.closest('button'); if (!b) return;
   if (b.dataset.view) view(b.dataset.view);
-  else if (b.dataset.add) add(b.dataset.add, defSize(P[b.dataset.add]));
+  else if (b.dataset.add) add(b.dataset.add);
   else if (b.hasAttribute('data-close')) b.closest('dialog').close();
-  else if (b.dataset.size) {
-    size = b.dataset.size;
-    b.parentElement.querySelectorAll('button').forEach(x => x.setAttribute('aria-pressed', x === b));
-    $('#padd').textContent = `Add to bag · ${money(priceOf(open, size))}`;
-  } else if (b.id === 'padd') { add(open.id, size); $('#product').close(); }
+  else if (b.id === 'padd') { add(open.id); $('#product').close(); }
   else if (b.dataset.q) {
     const l = bag[+b.dataset.i];
     l.qty += +b.dataset.q;
@@ -103,7 +98,7 @@ document.addEventListener('click', e => {
 
 /* ---------- order on WhatsApp ---------- */
 const orderText = (name, area) => ['Hello Kafmax, I would like to order:',
-  ...bag.map(l => `• ${l.qty} × ${P[l.id].name} (${l.size}) — ${money(priceOf(P[l.id], l.size) * l.qty)}`),
+  ...bag.map(l => `• ${l.qty} × ${full(P[l.id])} (${P[l.id].size}) — ${money(P[l.id].price * l.qty)}`),
   `Subtotal: ${money(total())}`, `Name: ${name}`, `Delivery area: ${area}`].join('\n');
 $('#order').onsubmit = e => {
   e.preventDefault();

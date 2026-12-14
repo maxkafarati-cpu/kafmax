@@ -53,7 +53,8 @@ h1 em{color:var(--goldl);font-weight:500}
 .card .pic img{width:100%;aspect-ratio:5/6;transition:transform .45s ease}
 .card .pic:hover img{transform:scale(1.045)}
 .tag{position:absolute;top:10px;left:10px;background:var(--ivory);color:var(--plum);border-radius:30px;padding:2px 11px;font-size:11px;letter-spacing:.12em;text-transform:uppercase}
-.card h3{font-size:22px;margin-top:12px}
+.card .brand{font-size:11px;letter-spacing:.2em;text-transform:uppercase;color:var(--gold);margin-top:12px}
+.card h3{font-size:22px}
 .card .fam{font-size:13px;color:var(--muted)}
 .card .row{display:flex;justify-content:space-between;align-items:center;gap:8px;margin-top:8px}
 .card .row b{font-weight:500}
@@ -63,7 +64,8 @@ h1 em{color:var(--goldl);font-weight:500}
 .gifts{background:var(--sand)}
 .grid.two{grid-template-columns:1fr 1fr;margin-top:26px}
 .gifts .card{display:grid;grid-template-columns:44% 1fr;gap:20px;align-items:center;background:var(--ivory);border-radius:18px;padding:14px}
-.gifts h3{margin-top:0;font-size:26px}
+.gifts .brand{margin-top:0}
+.gifts h3{font-size:26px}
 .gifts .line{margin:6px 0;font-weight:300}
 
 .finder{max-width:760px;text-align:center}
@@ -94,10 +96,7 @@ dialog::backdrop{background:#14080fb3}
 .notes{list-style:none;margin:16px 0;border-top:1px solid #2a14201f}
 .notes li{display:flex;gap:14px;padding:8px 0;border-bottom:1px solid #2a14201f;font-size:14px}
 .notes span{width:54px;flex:none;color:var(--gold);font-weight:500}
-.sizes{display:flex;gap:8px;margin:14px 0}
-.sizes button{flex:1;border:1px solid #2a142033;background:none;border-radius:10px;padding:7px 4px;font-size:14px}
-.sizes button small{display:block;color:var(--muted);font-size:12px}
-.sizes button[aria-pressed=true]{border-color:var(--plum);box-shadow:inset 0 0 0 1px var(--plum)}
+.drawn{font-size:12px;color:var(--muted);margin-bottom:12px}
 .info .btn{width:100%;cursor:pointer}
 
 .drawer{margin:0 0 0 auto;width:min(400px,100vw);height:100%;max-height:100%;padding:18px;overflow:auto}
