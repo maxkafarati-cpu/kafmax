@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 720">
+<defs><linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fdeccd"/><stop offset="1" stop-color="#f5cd95"/></linearGradient>
+<radialGradient id="gl"><stop offset="0" stop-color="#fff" stop-opacity=".85"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></radialGradient></defs>
+<rect width="600" height="720" fill="url(#bg)"/><circle cx="300" cy="330" r="270" fill="url(#gl)"/>
+<ellipse cx="300" cy="634" rx="178" ry="17" fill="#000" opacity=".18"/>
+<defs>
+<linearGradient id="al" x1="0" y1="0" x2=".25" y2="1"><stop offset="0" stop-color="#f4b23e"/><stop offset="1" stop-color="#b5521a"/></linearGradient>
+<linearGradient id="as" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#000" stop-opacity=".34"/><stop offset=".22" stop-color="#000" stop-opacity="0"/><stop offset=".78" stop-color="#000" stop-opacity="0"/><stop offset="1" stop-color="#000" stop-opacity=".38"/></linearGradient>
+<linearGradient id="ac" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#7d5b1c"/><stop offset=".3" stop-color="#f7e3ac"/><stop offset=".62" stop-color="#c59a45"/><stop offset="1" stop-color="#7d5b1c"/></linearGradient>
+<clipPath id="ap"><path d="M262 240 h76 v42 c70 30 118 112 118 214 c0 86-40 130-80 130 h-152 c-40 0-80-44-80-130 c0-102 48-184 118-214 z"/></clipPath></defs>
+<rect x="262" y="210" width="76" height="40" rx="5" fill="url(#ac)"/>
+<rect x="248" y="122" width="104" height="92" rx="12" fill="url(#ac)"/>
+<rect x="260" y="128" width="9" height="80" rx="4" fill="#fff" opacity=".45"/>
+<path d="M262 240 h76 v42 c70 30 118 112 118 214 c0 86-40 130-80 130 h-152 c-40 0-80-44-80-130 c0-102 48-184 118-214 z" fill="#ffffff" opacity=".55"/>
+<g clip-path="url(#ap)">
+<rect x="100" y="298" width="400" height="500" fill="url(#al)"/>
+<ellipse cx="300" cy="298" rx="200" ry="9" fill="#f4b23e"/>
+<rect x="100" y="150" width="400" height="500" fill="url(#as)"/>
+<rect x="100" y="596" width="400" height="60" fill="#fff" opacity=".2"/>
+</g>
+<path d="M262 240 h76 v42 c70 30 118 112 118 214 c0 86-40 130-80 130 h-152 c-40 0-80-44-80-130 c0-102 48-184 118-214 z" fill="none" stroke="#fff" stroke-width="5" opacity=".75"/>
+<path d="M262 240 h76 v42 c70 30 118 112 118 214 c0 86-40 130-80 130 h-152 c-40 0-80-44-80-130 c0-102 48-184 118-214 z" fill="none" stroke="#000" stroke-width="1.5" opacity=".18"/>
+<g clip-path="url(#ap)"><rect x="208" y="280" width="16" height="330" rx="8" fill="#fff" opacity=".3"/></g>
+<rect x="214" y="410" width="172" height="104" rx="3" fill="#fbf7ef"/>
+<rect x="220" y="416" width="160" height="92" fill="none" stroke="#b08d4c" stroke-width="1.2"/>
+<text x="300" y="456" text-anchor="middle" font-family="Georgia,serif" font-size="27" letter-spacing="5" fill="#2a1420">KAFMAX</text>
+<text x="300" y="486" text-anchor="middle" font-family="Georgia,serif" font-size="12" letter-spacing="2.4" fill="#7a5a2a">GOLDEN HOUR</text>
+</svg>

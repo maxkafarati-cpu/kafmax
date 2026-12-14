@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 720">
+<defs><linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1f4a3a"/><stop offset="1" stop-color="#0f2b22"/></linearGradient>
+<radialGradient id="gl"><stop offset="0" stop-color="#fff" stop-opacity=".85"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></radialGradient></defs>
+<rect width="600" height="720" fill="url(#bg)"/><circle cx="300" cy="330" r="270" fill="url(#gl)"/>
+
+<g transform="translate(214 530) scale(0.64) translate(-300 -626)"><defs>
+<linearGradient id="al" x1="0" y1="0" x2=".25" y2="1"><stop offset="0" stop-color="#d9456b"/><stop offset="1" stop-color="#6b0f2e"/></linearGradient>
+<linearGradient id="as" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#000" stop-opacity=".34"/><stop offset=".22" stop-color="#000" stop-opacity="0"/><stop offset=".78" stop-color="#000" stop-opacity="0"/><stop offset="1" stop-color="#000" stop-opacity=".38"/></linearGradient>
+<linearGradient id="ac" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#7d5b1c"/><stop offset=".3" stop-color="#f7e3ac"/><stop offset=".62" stop-color="#c59a45"/><stop offset="1" stop-color="#7d5b1c"/></linearGradient>
+<clipPath id="ap"><path d="M300 250 c100 0 168 82 168 184 c0 108-70 192-168 192 s-168-84-168-192 c0-102 68-184 168-184 z"/></clipPath></defs>
+<rect x="262" y="220" width="76" height="40" rx="5" fill="url(#ac)"/>
+<rect x="248" y="132" width="104" height="92" rx="12" fill="url(#ac)"/>
+<rect x="260" y="138" width="9" height="80" rx="4" fill="#fff" opacity=".45"/>
+<path d="M300 250 c100 0 168 82 168 184 c0 108-70 192-168 192 s-168-84-168-192 c0-102 68-184 168-184 z" fill="#ffffff" opacity=".55"/>
+<g clip-path="url(#ap)">
+<rect x="100" y="308" width="400" height="500" fill="url(#al)"/>
+<ellipse cx="300" cy="308" rx="200" ry="9" fill="#d9456b"/>
+<rect x="100" y="150" width="400" height="500" fill="url(#as)"/>
+<rect x="100" y="596" width="400" height="60" fill="#fff" opacity=".2"/>
+</g>
+<path d="M300 250 c100 0 168 82 168 184 c0 108-70 192-168 192 s-168-84-168-192 c0-102 68-184 168-184 z" fill="none" stroke="#fff" stroke-width="5" opacity=".75"/>
+<path d="M300 250 c100 0 168 82 168 184 c0 108-70 192-168 192 s-168-84-168-192 c0-102 68-184 168-184 z" fill="none" stroke="#000" stroke-width="1.5" opacity=".18"/>
+<g clip-path="url(#ap)"><rect x="208" y="290" width="16" height="330" rx="8" fill="#fff" opacity=".3"/></g>
+<rect x="214" y="396" width="172" height="104" rx="3" fill="#fbf7ef"/>
+<rect x="220" y="402" width="160" height="92" fill="none" stroke="#b08d4c" stroke-width="1.2"/>
+<text x="300" y="442" text-anchor="middle" font-family="Georgia,serif" font-size="27" letter-spacing="5" fill="#2a1420">KAFMAX</text>
+<text x="300" y="472" text-anchor="middle" font-family="Georgia,serif" font-size="10.5" letter-spacing="2.4" fill="#7a5a2a">VELVET HIBISCUS</text></g><g transform="translate(392 530) scale(0.64) translate(-300 -626)"><defs>
+<linearGradient id="bl" x1="0" y1="0" x2=".25" y2="1"><stop offset="0" stop-color="#d8912b"/><stop offset="1" stop-color="#54230b"/></linearGradient>
+<linearGradient id="bs" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#000" stop-opacity=".34"/><stop offset=".22" stop-color="#000" stop-opacity="0"/><stop offset=".78" stop-color="#000" stop-opacity="0"/><stop offset="1" stop-color="#000" stop-opacity=".38"/></linearGradient>
+<linearGradient id="bc" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#0b0a0f"/><stop offset=".3" stop-color="#6a6870"/><stop offset=".62" stop-color="#24222a"/><stop offset="1" stop-color="#0b0a0f"/></linearGradient>
+<clipPath id="bp"><path d="M190 368 c0-84 49-142 110-142 s110 58 110 142 v234 q0 24-24 24 h-172 q-24 0-24-24 z"/></clipPath></defs>
+<rect x="262" y="196" width="76" height="40" rx="5" fill="url(#bc)"/>
+<rect x="248" y="108" width="104" height="92" rx="12" fill="url(#bc)"/>
+<rect x="260" y="114" width="9" height="80" rx="4" fill="#fff" opacity=".45"/>
+<path d="M190 368 c0-84 49-142 110-142 s110 58 110 142 v234 q0 24-24 24 h-172 q-24 0-24-24 z" fill="#ffffff" opacity=".55"/>
+<g clip-path="url(#bp)">
+<rect x="100" y="284" width="400" height="500" fill="url(#bl)"/>
+<ellipse cx="300" cy="284" rx="200" ry="9" fill="#d8912b"/>
+<rect x="100" y="150" width="400" height="500" fill="url(#bs)"/>
+<rect x="100" y="596" width="400" height="60" fill="#fff" opacity=".2"/>
+</g>
+<path d="M190 368 c0-84 49-142 110-142 s110 58 110 142 v234 q0 24-24 24 h-172 q-24 0-24-24 z" fill="none" stroke="#fff" stroke-width="5" opacity=".75"/>
+<path d="M190 368 c0-84 49-142 110-142 s110 58 110 142 v234 q0 24-24 24 h-172 q-24 0-24-24 z" fill="none" stroke="#000" stroke-width="1.5" opacity=".18"/>
+<g clip-path="url(#bp)"><rect x="208" y="266" width="16" height="330" rx="8" fill="#fff" opacity=".3"/></g>
+<rect x="214" y="398" width="172" height="104" rx="3" fill="#fbf7ef"/>
+<rect x="220" y="404" width="160" height="92" fill="none" stroke="#b08d4c" stroke-width="1.2"/>
+<text x="300" y="444" text-anchor="middle" font-family="Georgia,serif" font-size="27" letter-spacing="5" fill="#2a1420">KAFMAX</text>
+<text x="300" y="474" text-anchor="middle" font-family="Georgia,serif" font-size="10.5" letter-spacing="2.4" fill="#7a5a2a">MIDNIGHT AMBER</text></g><path d="M96 468 h408 v170 q0 14-14 14 h-380 q-14 0-14-14 z" fill="#8e1f33"/><rect x="82" y="446" width="436" height="40" rx="8" fill="#a82a40"/><rect x="282" y="446" width="36" height="206" fill="#c59a45"/><g fill="#c59a45"><path d="M300 446 c-20-46-78-42-70-8 c6 24 46 18 70 8 z"/><path d="M300 446 c20-46 78-42 70-8 c-6 24-46 18-70 8 z"/><circle cx="300" cy="446" r="11"/></g>
+</svg>

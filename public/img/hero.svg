@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 640">
+<defs><radialGradient id="gl"><stop offset="0" stop-color="#f6d992" stop-opacity=".55"/><stop offset="1" stop-color="#f6d992" stop-opacity="0"/></radialGradient></defs>
+<circle cx="380" cy="320" r="320" fill="url(#gl)"/>
+<ellipse cx="380" cy="588" rx="330" ry="22" fill="#000" opacity=".35"/>
+<g transform="translate(190 572) scale(0.78) translate(-300 -626)"><defs>
+<linearGradient id="al" x1="0" y1="0" x2=".25" y2="1"><stop offset="0" stop-color="#d9456b"/><stop offset="1" stop-color="#6b0f2e"/></linearGradient>
+<linearGradient id="as" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#000" stop-opacity=".34"/><stop offset=".22" stop-color="#000" stop-opacity="0"/><stop offset=".78" stop-color="#000" stop-opacity="0"/><stop offset="1" stop-color="#000" stop-opacity=".38"/></linearGradient>
+<linearGradient id="ac" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#7d5b1c"/><stop offset=".3" stop-color="#f7e3ac"/><stop offset=".62" stop-color="#c59a45"/><stop offset="1" stop-color="#7d5b1c"/></linearGradient>
+<clipPath id="ap"><path d="M300 250 c100 0 168 82 168 184 c0 108-70 192-168 192 s-168-84-168-192 c0-102 68-184 168-184 z"/></clipPath></defs>
+<rect x="262" y="220" width="76" height="40" rx="5" fill="url(#ac)"/>
+<rect x="248" y="132" width="104" height="92" rx="12" fill="url(#ac)"/>
+<rect x="260" y="138" width="9" height="80" rx="4" fill="#fff" opacity=".45"/>
+<path d="M300 250 c100 0 168 82 168 184 c0 108-70 192-168 192 s-168-84-168-192 c0-102 68-184 168-184 z" fill="#ffffff" opacity=".55"/>
+<g clip-path="url(#ap)">
+<rect x="100" y="308" width="400" height="500" fill="url(#al)"/>
+<ellipse cx="300" cy="308" rx="200" ry="9" fill="#d9456b"/>
+<rect x="100" y="150" width="400" height="500" fill="url(#as)"/>
+<rect x="100" y="596" width="400" height="60" fill="#fff" opacity=".2"/>
+</g>
+<path d="M300 250 c100 0 168 82 168 184 c0 108-70 192-168 192 s-168-84-168-192 c0-102 68-184 168-184 z" fill="none" stroke="#fff" stroke-width="5" opacity=".75"/>
+<path d="M300 250 c100 0 168 82 168 184 c0 108-70 192-168 192 s-168-84-168-192 c0-102 68-184 168-184 z" fill="none" stroke="#000" stroke-width="1.5" opacity=".18"/>
+<g clip-path="url(#ap)"><rect x="208" y="290" width="16" height="330" rx="8" fill="#fff" opacity=".3"/></g>
+<rect x="214" y="396" width="172" height="104" rx="3" fill="#fbf7ef"/>
+<rect x="220" y="402" width="160" height="92" fill="none" stroke="#b08d4c" stroke-width="1.2"/>
+<text x="300" y="442" text-anchor="middle" font-family="Georgia,serif" font-size="27" letter-spacing="5" fill="#2a1420">KAFMAX</text>
+<text x="300" y="472" text-anchor="middle" font-family="Georgia,serif" font-size="10.5" letter-spacing="2.4" fill="#7a5a2a">VELVET HIBISCUS</text></g><g transform="translate(578 578) scale(0.76) translate(-300 -626)"><defs>
+<linearGradient id="bl" x1="0" y1="0" x2=".25" y2="1"><stop offset="0" stop-color="#4fb5c4"/><stop offset="1" stop-color="#0d4a63"/></linearGradient>
+<linearGradient id="bs" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#000" stop-opacity=".34"/><stop offset=".22" stop-color="#000" stop-opacity="0"/><stop offset=".78" stop-color="#000" stop-opacity="0"/><stop offset="1" stop-color="#000" stop-opacity=".38"/></linearGradient>
+<linearGradient id="bc" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#737b86"/><stop offset=".3" stop-color="#ffffff"/><stop offset=".62" stop-color="#c3c8cf"/><stop offset="1" stop-color="#737b86"/></linearGradient>
+<clipPath id="bp"><path d="M214 214 q0-20 20-20 h132 q20 0 20 20 v394 q0 18-18 18 h-136 q-18 0-18-18 z"/></clipPath></defs>
+<rect x="262" y="164" width="76" height="40" rx="5" fill="url(#bc)"/>
+<rect x="248" y="76" width="104" height="92" rx="12" fill="url(#bc)"/>
+<rect x="260" y="82" width="9" height="80" rx="4" fill="#fff" opacity=".45"/>
+<path d="M214 214 q0-20 20-20 h132 q20 0 20 20 v394 q0 18-18 18 h-136 q-18 0-18-18 z" fill="#ffffff" opacity=".55"/>
+<g clip-path="url(#bp)">
+<rect x="100" y="252" width="400" height="500" fill="url(#bl)"/>
+<ellipse cx="300" cy="252" rx="200" ry="9" fill="#4fb5c4"/>
+<rect x="100" y="150" width="400" height="500" fill="url(#bs)"/>
+<rect x="100" y="596" width="400" height="60" fill="#fff" opacity=".2"/>
+</g>
+<path d="M214 214 q0-20 20-20 h132 q20 0 20 20 v394 q0 18-18 18 h-136 q-18 0-18-18 z" fill="none" stroke="#fff" stroke-width="5" opacity=".75"/>
+<path d="M214 214 q0-20 20-20 h132 q20 0 20 20 v394 q0 18-18 18 h-136 q-18 0-18-18 z" fill="none" stroke="#000" stroke-width="1.5" opacity=".18"/>
+<g clip-path="url(#bp)"><rect x="232" y="234" width="16" height="330" rx="8" fill="#fff" opacity=".3"/></g>
+<rect x="222" y="378" width="156" height="104" rx="3" fill="#fbf7ef"/>
+<rect x="228" y="384" width="144" height="92" fill="none" stroke="#b08d4c" stroke-width="1.2"/>
+<text x="300" y="424" text-anchor="middle" font-family="Georgia,serif" font-size="27" letter-spacing="5" fill="#2a1420">KAFMAX</text>
+<text x="300" y="454" text-anchor="middle" font-family="Georgia,serif" font-size="12" letter-spacing="2.4" fill="#7a5a2a">LAGOON BREEZE</text></g><g transform="translate(384 590) scale(1) translate(-300 -626)"><defs>
+<linearGradient id="cl" x1="0" y1="0" x2=".25" y2="1"><stop offset="0" stop-color="#b9772f"/><stop offset="1" stop-color="#3b1d0a"/></linearGradient>
+<linearGradient id="cs" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#000" stop-opacity=".34"/><stop offset=".22" stop-color="#000" stop-opacity="0"/><stop offset=".78" stop-color="#000" stop-opacity="0"/><stop offset="1" stop-color="#000" stop-opacity=".38"/></linearGradient>
+<linearGradient id="cc" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#7d5b1c"/><stop offset=".3" stop-color="#f7e3ac"/><stop offset=".62" stop-color="#c59a45"/><stop offset="1" stop-color="#7d5b1c"/></linearGradient>
+<clipPath id="cp"><path d="M178 262 q0-26 26-26 h192 q26 0 26 26 v338 q0 26-26 26 h-192 q-26 0-26-26 z"/></clipPath></defs>
+<rect x="262" y="206" width="76" height="40" rx="5" fill="url(#cc)"/>
+<rect x="248" y="118" width="104" height="92" rx="12" fill="url(#cc)"/>
+<rect x="260" y="124" width="9" height="80" rx="4" fill="#fff" opacity=".45"/>
+<path d="M178 262 q0-26 26-26 h192 q26 0 26 26 v338 q0 26-26 26 h-192 q-26 0-26-26 z" fill="#ffffff" opacity=".55"/>
+<g clip-path="url(#cp)">
+<rect x="100" y="294" width="400" height="500" fill="url(#cl)"/>
+<ellipse cx="300" cy="294" rx="200" ry="9" fill="#b9772f"/>
+<rect x="100" y="150" width="400" height="500" fill="url(#cs)"/>
+<rect x="100" y="596" width="400" height="60" fill="#fff" opacity=".2"/>
+</g>
+<path d="M178 262 q0-26 26-26 h192 q26 0 26 26 v338 q0 26-26 26 h-192 q-26 0-26-26 z" fill="none" stroke="#fff" stroke-width="5" opacity=".75"/>
+<path d="M178 262 q0-26 26-26 h192 q26 0 26 26 v338 q0 26-26 26 h-192 q-26 0-26-26 z" fill="none" stroke="#000" stroke-width="1.5" opacity=".18"/>
+<g clip-path="url(#cp)"><rect x="208" y="276" width="16" height="330" rx="8" fill="#fff" opacity=".3"/></g>
+<rect x="214" y="388" width="172" height="104" rx="3" fill="#fbf7ef"/>
+<rect x="220" y="394" width="160" height="92" fill="none" stroke="#b08d4c" stroke-width="1.2"/>
+<text x="300" y="434" text-anchor="middle" font-family="Georgia,serif" font-size="27" letter-spacing="5" fill="#2a1420">KAFMAX</text>
+<text x="300" y="464" text-anchor="middle" font-family="Georgia,serif" font-size="12" letter-spacing="2.4" fill="#7a5a2a">HARMATTAN OUD</text></g>
+</svg>

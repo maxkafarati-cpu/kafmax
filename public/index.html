@@ -1,0 +1,116 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Kafmax Parfums | Perfume store in Nigeria</title>
+<meta name="description" content="Kafmax Parfums: oud, floral, fresh and amber perfumes, plus Christmas gift sets. Choose your bottle and order on WhatsApp.">
+<meta name="theme-color" content="#2a1420">
+<link rel="canonical" href="https://kafmax.maxkafarati.workers.dev/">
+<meta property="og:title" content="Kafmax Parfums">
+<meta property="og:description" content="Find your scent. Eight perfumes and two Christmas gift sets.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://kafmax.maxkafarati.workers.dev/">
+<meta property="og:image" content="https://kafmax.maxkafarati.workers.dev/share.jpg">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Jost:wght@300;400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#shop">Skip to the perfumes</a>
+<header>
+  <a class="logo" href="#top">KAFMAX<small>PARFUMS</small></a>
+  <nav>
+    <a href="#shop">Shop</a>
+    <a href="#gifts">Gift sets</a>
+    <a href="#finder">Scent finder</a>
+  </nav>
+  <button class="bagbtn" id="bagbtn" type="button">Bag <span id="count">0</span></button>
+</header>
+
+<main id="top">
+  <section class="hero">
+    <div class="snow" id="snow" aria-hidden="true"></div>
+    <div>
+      <p class="eyebrow" id="season">The Kafmax collection</p>
+      <h1>A scent they will <em>remember</em> you by.</h1>
+      <p class="lead">Eight perfumes from bright citrus to deep oud. Pick your bottle, then order on WhatsApp.</p>
+      <p class="cta"><a class="btn gold" href="#shop">Shop perfumes</a><a class="btn line" href="#finder">Find my scent</a></p>
+    </div>
+    <img src="img/hero.svg" alt="Three Kafmax perfume bottles: Velvet Hibiscus, Harmattan Oud and Lagoon Breeze" width="760" height="640">
+  </section>
+
+  <section id="shop" class="wrap">
+    <h2>The perfumes</h2>
+    <div class="bar">
+      <div class="chips" id="chips" role="group" aria-label="Filter perfumes">
+        <button type="button" data-f="all" aria-pressed="true">All</button>
+        <button type="button" data-f="her" aria-pressed="false">For her</button>
+        <button type="button" data-f="him" aria-pressed="false">For him</button>
+        <button type="button" data-f="unisex" aria-pressed="false">Unisex</button>
+      </div>
+      <label class="sort">Sort
+        <select id="sort"><option value="">Featured</option><option value="up">Price: low to high</option><option value="down">Price: high to low</option></select>
+      </label>
+    </div>
+    <div class="grid" id="grid"></div>
+  </section>
+
+  <section id="gifts" class="gifts">
+    <div class="wrap">
+      <p class="eyebrow">Gifting</p>
+      <h2>Christmas gift sets</h2>
+      <div class="grid two" id="sets"></div>
+    </div>
+  </section>
+
+  <section id="finder" class="wrap finder">
+    <h2>Find your scent</h2>
+    <p class="sub">Three quick taps and we will match you.</p>
+    <form id="quiz">
+      <fieldset><legend>What do you love?</legend>
+        <label><input type="radio" name="vibe" value="fresh" required><span>Fresh and clean</span></label>
+        <label><input type="radio" name="vibe" value="floral"><span>Flowers</span></label>
+        <label><input type="radio" name="vibe" value="sweet"><span>Sweet and warm</span></label>
+        <label><input type="radio" name="vibe" value="deep"><span>Deep and smoky</span></label>
+      </fieldset>
+      <fieldset><legend>When will you wear it?</legend>
+        <label><input type="radio" name="when" value="day" required><span>Daytime</span></label>
+        <label><input type="radio" name="when" value="night"><span>Evenings</span></label>
+      </fieldset>
+      <fieldset><legend>Who is it for?</legend>
+        <label><input type="radio" name="who" value="her" required><span>Her</span></label>
+        <label><input type="radio" name="who" value="him"><span>Him</span></label>
+        <label><input type="radio" name="who" value="any"><span>Anyone</span></label>
+      </fieldset>
+    </form>
+    <div id="match" class="match" aria-live="polite"></div>
+  </section>
+</main>
+
+<footer>
+  <div class="logo">KAFMAX<small>PARFUMS</small></div>
+  <p>Prices, stock and delivery are confirmed on WhatsApp before you pay.</p>
+  <p><a href="https://wa.me/2348072470751" target="_blank" rel="noopener">WhatsApp +234 807 247 0751</a></p>
+  <p class="by">Website by <a href="https://allexpertstudio.maxkafarati.workers.dev" target="_blank" rel="noopener">Austin K.</a></p>
+</footer>
+
+<dialog id="product" aria-labelledby="pname"></dialog>
+
+<dialog id="bag" class="drawer" aria-labelledby="bagtitle">
+  <div class="dhead"><h2 id="bagtitle">Your bag</h2><button type="button" class="x" data-close aria-label="Close">×</button></div>
+  <ul id="lines"></ul>
+  <form id="order">
+    <p class="total"><span>Subtotal</span><b id="total"></b></p>
+    <label>Your name<input name="name" autocomplete="name" required maxlength="60"></label>
+    <label>Delivery area<input name="area" placeholder="e.g. Yaba, Lagos" required maxlength="80"></label>
+    <button class="btn gold" type="submit">Order on WhatsApp</button>
+    <p class="note">This opens WhatsApp with your order written out. Nothing is charged here.</p>
+  </form>
+</dialog>
+
+<div class="toast" id="toast" role="status"></div>
+<script src="products.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
